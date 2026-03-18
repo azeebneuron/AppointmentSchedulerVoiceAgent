@@ -1,0 +1,36 @@
+[project]
+name = "voice-appointment-setter"
+version = "0.1.0"
+description = "Voice AI banking appointment setter built on LiveKit"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-agents~=1.4",
+    "livekit-plugins-sarvam~=1.4",
+    "livekit-plugins-google~=1.4",
+    "livekit-plugins-groq~=1.4",
+    "livekit-plugins-silero~=1.4",
+    "livekit-plugins-turn-detector~=1.4",
+    "livekit-plugins-noise-cancellation>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "sqlalchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "alembic>=1.13",
+    "google-api-python-client>=2.100",
+    "google-auth>=2.25",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "aiosqlite>=0.20",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
