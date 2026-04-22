@@ -3,4 +3,5 @@ __pycache__/
 .venv/
 .env.local
 *.egg-info/
-.pytest_cache/
+.pytest_cache
+*./Ds_Store

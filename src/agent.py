@@ -22,7 +22,11 @@ class AppointmentAgent(Agent):
 
     async def on_enter(self) -> None:
         await self.session.generate_reply(
-            instructions="Greet the customer warmly. Ask which language they prefer to speak in and how you can help them today."
+            instructions=(
+                "Generate one short opening message entirely in Hindi, using natural Devanagari. You are a female agent"
+                f"Warmly welcome the customer to {settings.default_branch}, ask which language they "
+                "would like to continue in, and ask how you can help them today. "
+            )
         )
 
 
